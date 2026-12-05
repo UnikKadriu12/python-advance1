@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "name":"Donjeta",
+      "surname":"zogaj",
+      "age":26,
+      "username":"Donje",
+      "password":"123456",
+      "email":"donjeta@gmail.com"
+    },
+     {
+      "name":"Suela",
+      "surname":"Hasani",
+      "age":19,
+      "username":"suela",
+      "password":"123456",
+      "email":"suelaa@gmail.com"
+    },
+     {
+      "name":"Unik",
+      "surname":"Kadriu",
+      "age":14,
+      "username":"unik",
+      "password":"123456",
+      "email":"unik@gmail.com"
+    }
+  ]
+   
+    }
+  
