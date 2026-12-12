@@ -22,5 +22,5 @@ def update_item(item_id:int,name:str,price:float):
 def create_item(name:str,price:float):
     return {"item_name":name,"items_price":price}
 @app.delete("/items/{{items_id}")
-def delete_item(item_id:int)
+def delete_item(item_id:int):
     return {"message":f"Item{item_id} delete"}
